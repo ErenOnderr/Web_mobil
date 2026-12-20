@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Eren Önder ile iletişime geçin: proje, iş birliği ve staj teklifleri.">
+  <title>Eren Önder | İletişim</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/tema.js"></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/iletisim.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#icerik">İçeriğe geç</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">Eren Önder</a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="siteNav">
+        <span class="menu-toggle__bars" aria-hidden="true"></span>
+        <span class="menu-toggle__label">Menü</span>
+      </button>
+      <nav class="site-nav" id="siteNav" aria-label="Ana menü">
+        <ul class="site-nav__list">
+          <li><a href="index.html">Ana sayfa</a></li>
+          <li><a href="projeler.html">Projeler</a></li>
+          <li><a href="hakkimda.html">Hakkımda</a></li>
+          <li><a href="iletisim.html" aria-current="page">İletişim</a></li>
+        </ul>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false">Koyu tema</button>
+      </nav>
+    </div>
+  </header>
+
+  <main tabindex="-1" id="icerik" class="container">
+    <header class="page-head">
+      <h1>İletişim</h1>
+      <p>Bir proje, iş birliği ya da staj için yazabilirsin. Genellikle iki gün içinde dönüyorum.</p>
+    </header>
+
+    <div class="contact-grid">
+      <section aria-labelledby="formBaslik">
+        <h2 id="formBaslik" class="visually-hidden">İletişim formu</h2>
+        <form class="contact-form" id="contactForm" action="#" method="post">
+          <div class="field">
+            <label for="ad">Adın</label>
+            <input type="text" id="ad" name="ad" required minlength="2" maxlength="60" autocomplete="name" aria-describedby="adHata">
+            <p class="field__error" id="adHata"></p>
+          </div>
+
+          <div class="field">
+            <label for="eposta">E-posta adresin</label>
+            <input type="email" id="eposta" name="eposta" required maxlength="100" autocomplete="email" aria-describedby="epostaHata">
+            <p class="field__error" id="epostaHata"></p>
+          </div>
+
+          <div class="field">
+            <label for="konu">Konu</label>
+            <select id="konu" name="konu" required aria-describedby="konuHata">
+              <option value="">Bir konu seç</option>
+              <option value="proje">Proje teklifi</option>
+              <option value="isbirligi">İş birliği</option>
+              <option value="staj">Staj veya iş</option>
+              <option value="diger">Diğer</option>
+            </select>
+            <p class="field__error" id="konuHata"></p>
+          </div>
+
+          <div class="field">
+            <label for="mesaj">Mesajın</label>
+            <textarea id="mesaj" name="mesaj" rows="6" required minlength="20" maxlength="600" aria-describedby="mesajSayac mesajHata"></textarea>
+            <p class="field__hint" id="mesajSayac">0 / 600</p>
+            <p class="field__error" id="mesajHata"></p>
+          </div>
+
+          <div class="field">
+            <label class="check">
+              <input type="checkbox" id="onay" name="onay" required aria-describedby="onayHata">
+              <span>Bilgilerimin yalnızca bu mesaja yanıt vermek için kullanılmasını kabul ediyorum.</span>
+            </label>
+            <p class="field__error" id="onayHata"></p>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn btn--primary" type="submit">Mesajı gönder</button>
+            <p class="field__hint" id="taslakBilgi">Yazdıkların bu tarayıcıda taslak olarak saklanır.</p>
+          </div>
+        </form>
+
+        <div class="form-success" id="formSuccess" tabindex="-1" hidden>
+          <h3 id="successBaslik">Mesajın hazır</h3>
+          <p id="successMetin"></p>
+          <div class="form-actions">
+            <a class="btn btn--primary" id="mailLink" href="mailto:erenn364@gmail.com">E-posta uygulamasında aç</a>
+            <button class="btn" id="yeniMesaj" type="button">Yeni mesaj yaz</button>
+          </div>
+        </div>
+      </section>
+
+      <aside class="contact-aside" aria-labelledby="digerBaslik">
+        <h2 id="digerBaslik">Diğer yollar</h2>
+        <dl class="spec">
+          <div class="spec__row">
+            <dt>E-posta</dt>
+            <dd><a href="mailto:erenn364@gmail.com">erenn364@gmail.com</a></dd>
+          </div>
+          <div class="spec__row">
+            <dt>GitHub</dt>
+            <dd><a href="https://github.com/ErenOnderr" target="_blank" rel="noopener">ErenOnderr</a></dd>
+          </div>
+          <div class="spec__row">
+            <dt>Konum</dt>
+            <dd>Rize, Türkiye</dd>
+          </div>
+        </dl>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>© <span id="yil">2026</span> Eren Önder</p>
+      <ul class="site-footer__links">
+        <li><a href="https://github.com/ErenOnderr" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="mailto:erenn364@gmail.com">E-posta</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Sayfanın başına dön">Yukarı</button>
+</body>
+</html>

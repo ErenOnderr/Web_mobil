@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Eren Önder hakkında: eğitim, deneyim ve teknik yetkinlikler.">
+  <title>Eren Önder | Hakkımda</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/tema.js"></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#icerik">İçeriğe geç</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">Eren Önder</a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="siteNav">
+        <span class="menu-toggle__bars" aria-hidden="true"></span>
+        <span class="menu-toggle__label">Menü</span>
+      </button>
+      <nav class="site-nav" id="siteNav" aria-label="Ana menü">
+        <ul class="site-nav__list">
+          <li><a href="index.html">Ana sayfa</a></li>
+          <li><a href="projeler.html">Projeler</a></li>
+          <li><a href="hakkimda.html" aria-current="page">Hakkımda</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false">Koyu tema</button>
+      </nav>
+    </div>
+  </header>
+
+  <main tabindex="-1" id="icerik" class="container">
+    <header class="page-head">
+      <h1>Hakkımda</h1>
+      <p>Recep Tayyip Erdoğan Üniversitesi'nde bilgisayar mühendisliği okuyorum. 2025'in sonunda kendi yazılım şirketim NovanestTech'i kurdum ve 2026 boyunca müşteri projeleri geliştirdim. Bir fikri tasarımdan canlı sunucuya kadar kendim götürmeyi seviyorum; işin donanım tarafı da en az yazılım kadar ilgimi çekiyor.</p>
+    </header>
+
+    <section class="section about-grid" aria-labelledby="yolBaslik">
+      <div>
+        <h2 id="yolBaslik">Eğitim ve deneyim</h2>
+        <p class="section__note">Yeniden eskiye doğru.</p>
+      </div>
+      <ol class="timeline">
+        <li class="timeline__item">
+          <p class="timeline__date"><time datetime="2026-12">Aralık 2026</time>, devam ediyor</p>
+          <h3>Siber Vatan 2027 Programı</h3>
+          <p>Doğu Karadeniz Kalkınma Ajansı bünyesinde, OYS ve atölye platformları üzerinden uygulamalı siber güvenlik eğitimi.</p>
+        </li>
+        <li class="timeline__item">
+          <p class="timeline__date"><time datetime="2026-10">Ekim 2026</time></p>
+          <h3>İş birlikli yazılım geliştirme</h3>
+          <p>GitHub üzerinde ortak depo ve issue panosuyla takım içi görev ve sürüm takibi.</p>
+        </li>
+        <li class="timeline__item">
+          <p class="timeline__date"><time datetime="2026-08">Ağustos</time> – <time datetime="2026-09">Eylül 2026</time></p>
+          <h3>Sürücü kursu platformu ve 3D park simülatörü</h3>
+          <p>Three.js ile tarayıcıda çalışan park simülatörü, MEB e-sınav modülü ve kaydırma animasyonları içeren bir müşteri projesi.</p>
+        </li>
+        <li class="timeline__item">
+          <p class="timeline__date"><time datetime="2025-12">Aralık 2025</time> – <time datetime="2026">2026</time></p>
+          <h3>NovanestTech, kurucu ve yazılım geliştirici</h3>
+          <p>Web uygulamaları, UI/UX prototipleme, performans optimizasyonu ve canlı sunucu bakımı. Aynı ay Trafik Koçu uygulamasını Google Play'de yayınladım.</p>
+        </li>
+        <li class="timeline__item">
+          <p class="timeline__date"><time datetime="2024">2024</time>, devam ediyor</p>
+          <h3>RTEÜ Bilgisayar Mühendisliği</h3>
+          <p>Lisans, şu an 3. sınıf.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section" aria-labelledby="yetenekBaslik">
+      <h2 id="yetenekBaslik">Teknik yetkinlikler</h2>
+      <div class="skill-grid">
+        <article class="skill-card">
+          <h3>Web ve arayüz</h3>
+          <ul class="tag-list">
+            <li>JavaScript (ES2024)</li>
+            <li>HTML ve CSS</li>
+            <li>Three.js / WebGL</li>
+            <li>GSAP</li>
+            <li>Vite</li>
+            <li>Tailwind CSS</li>
+            <li>UI/UX prototipleme</li>
+          </ul>
+        </article>
+        <article class="skill-card">
+          <h3>Mobil ve diller</h3>
+          <ul class="tag-list">
+            <li>Android</li>
+            <li>Google Play yayın süreci</li>
+            <li>Java</li>
+            <li>C</li>
+          </ul>
+        </article>
+        <article class="skill-card">
+          <h3>Donanım ve sistem</h3>
+          <ul class="tag-list">
+            <li>Sistem toplama (AM4)</li>
+            <li>Termal bakım</li>
+            <li>BIOS ve RAM hız aşırtma</li>
+            <li>Raspberry Pi</li>
+            <li>IoT ve uç bilişim</li>
+          </ul>
+        </article>
+        <article class="skill-card">
+          <h3>Siber güvenlik</h3>
+          <ul class="tag-list">
+            <li>LLM uygulama güvenliği</li>
+            <li>OWASP Top 10 for LLM</li>
+            <li>Prompt injection, RAG poisoning</li>
+            <li>OSINT</li>
+            <li>Kriptografi temelleri</li>
+          </ul>
+        </article>
+        <article class="skill-card">
+          <h3>Medya ve araçlar</h3>
+          <ul class="tag-list">
+            <li>FFmpeg</li>
+            <li>ImageMagick</li>
+            <li>Ghostscript</li>
+            <li>Git / GitHub</li>
+            <li>Hostinger</li>
+          </ul>
+        </article>
+        <article class="skill-card">
+          <h3>Diller</h3>
+          <ul class="tag-list">
+            <li>Türkçe, ana dil</li>
+            <li>İngilizce, orta düzey</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>© <span id="yil">2026</span> Eren Önder</p>
+      <ul class="site-footer__links">
+        <li><a href="https://github.com/ErenOnderr" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="mailto:erenn364@gmail.com">E-posta</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Sayfanın başına dön">Yukarı</button>
+</body>
+</html>

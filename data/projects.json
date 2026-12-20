@@ -1,0 +1,74 @@
+[
+  {
+    "id": "surucu-kursu",
+    "baslik": "Sürücü kursu platformu ve 3D park simülatörü",
+    "kategori": "web",
+    "tarih": "Ağustos – Eylül 2026",
+    "ozet": "Bir sürücü kursu için tarayıcıda çalışan 3D park simülatörü, MEB e-sınav modülü ve kaydırma animasyonları içeren web platformu. Hostinger üzerinde yayında, bakımını ben yapıyorum.",
+    "teknolojiler": ["Three.js", "WebGL", "GSAP", "Vanilla JS", "Hostinger"],
+    "gorsel": "img/proje-surucu-kursu.svg",
+    "gorselAlt": "Üstten görünüşte park alanı ve park yerine giren bir araç çizimi",
+    "baglanti": { "etiket": "Siteyi aç", "adres": "https://osmanlısürücükursu.com" },
+    "oneCikan": true
+  },
+  {
+    "id": "trafik-kocu",
+    "baslik": "Trafik Koçu",
+    "kategori": "mobil",
+    "tarih": "Aralık 2025",
+    "ozet": "Ehliyet sınavına hazırlanan adaylar için geliştirdiğim Android uygulaması. Google Play Store'da yayında.",
+    "teknolojiler": ["Android", "Google Play"],
+    "gorsel": "img/proje-trafik-kocu.svg",
+    "gorselAlt": "Ekranında çoktan seçmeli sınav sorusu görünen bir telefon çizimi",
+    "baglanti": { "etiket": "Google Play'de gör", "adres": "https://play.google.com/store/apps/details?id=com.trafikkocu.app" },
+    "oneCikan": true
+  },
+  {
+    "id": "novanesttech",
+    "baslik": "NovanestTech",
+    "kategori": "web",
+    "tarih": "Aralık 2025 – 2026",
+    "ozet": "Kurduğum ve 2026 boyunca yürüttüğüm yazılım ve web geliştirme şirketi. Müşteriler için web uygulamaları, arayüz prototipleri, medya ve performans optimizasyonu, canlı sunucu dağıtımı ve bakımı yaptım.",
+    "teknolojiler": ["Vanilla JS", "Vite", "UI/UX", "Hostinger"],
+    "gorsel": "img/proje-novanesttech.svg",
+    "gorselAlt": "İçinde sayfa düzeni taslağı olan bir tarayıcı penceresi çizimi",
+    "baglanti": null,
+    "oneCikan": true
+  },
+  {
+    "id": "lru-cache",
+    "baslik": "LRU Cache Simulator",
+    "kategori": "akademik",
+    "tarih": "Güz 2026",
+    "ozet": "CEN207 Veri Yapıları dönem projesi. Hash tablosu ve çift yönlü bağlı listeyle O(1) erişimli en son kullanılan önbelleği. İki kişilik ekip; önce C, ardından Java sürümü.",
+    "teknolojiler": ["C", "Java", "Veri yapıları"],
+    "gorsel": "img/proje-lru-cache.svg",
+    "gorselAlt": "Oklarla birbirine bağlı dört kutudan oluşan bağlı liste çizimi",
+    "baglanti": null,
+    "oneCikan": false
+  },
+  {
+    "id": "am4-sistem",
+    "baslik": "AM4 sistem kurulumu ve optimizasyonu",
+    "kategori": "donanim",
+    "tarih": "2026",
+    "ozet": "Ryzen 5 5600 ve RTX 3080 ile masaüstü sistem kurulumu. Ekran kartında termal macun yenileme, kasa içi hava akışı düzenlemesi ve BIOS üzerinden DDR4 belleği 2133 MHz'ten 2666 MHz'e kararlı şekilde çıkarma.",
+    "teknolojiler": ["Donanım montajı", "Termal bakım", "BIOS", "Hız aşırtma"],
+    "gorsel": "img/proje-am4-sistem.svg",
+    "gorselAlt": "İşlemci soketi, bellek yuvaları ve ekran kartı görünen bir anakart çizimi",
+    "baglanti": null,
+    "oneCikan": false
+  },
+  {
+    "id": "portfolyo",
+    "baslik": "Bu portfolyo sitesi",
+    "kategori": "akademik",
+    "tarih": "Aralık 2026",
+    "ozet": "CEN303 Web Mobil Programlama final projesi. Hiçbir kütüphane kullanmadan HTML, CSS ve JavaScript ile yazıldı; proje verisi JSON'dan, depolar GitHub API'sinden geliyor.",
+    "teknolojiler": ["HTML", "CSS", "JavaScript", "Fetch API"],
+    "gorsel": "img/proje-portfolyo.svg",
+    "gorselAlt": "Açılı ve köşeli parantezlerden oluşan kod simgesi çizimi",
+    "baglanti": { "etiket": "Kaynak kodu", "adres": "https://github.com/ErenOnderr/Web_mobil" },
+    "oneCikan": false
+  }
+]

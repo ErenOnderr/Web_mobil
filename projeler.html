@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Eren Önder'in web, mobil, donanım ve akademik projeleri ile GitHub depoları.">
+  <title>Eren Önder | Projeler</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/tema.js"></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/projeler.js" defer></script>
+  <script src="js/github.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#icerik">İçeriğe geç</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">Eren Önder</a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="siteNav">
+        <span class="menu-toggle__bars" aria-hidden="true"></span>
+        <span class="menu-toggle__label">Menü</span>
+      </button>
+      <nav class="site-nav" id="siteNav" aria-label="Ana menü">
+        <ul class="site-nav__list">
+          <li><a href="index.html">Ana sayfa</a></li>
+          <li><a href="projeler.html" aria-current="page">Projeler</a></li>
+          <li><a href="hakkimda.html">Hakkımda</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false">Koyu tema</button>
+      </nav>
+    </div>
+  </header>
+
+  <main tabindex="-1" id="icerik" class="container">
+    <header class="page-head">
+      <h1>Projeler</h1>
+      <p>Yayında olan işlerim, okul projelerim ve GitHub'daki açık depolarım.</p>
+    </header>
+
+    <section class="section" aria-labelledby="islerBaslik">
+      <h2 id="islerBaslik">İşlerim</h2>
+
+      <div class="toolbar">
+        <div class="chip-group" id="categoryFilter" role="group" aria-label="Kategoriye göre filtrele">
+          <button class="chip" type="button" data-kategori="tumu" aria-pressed="true">Tümü</button>
+          <button class="chip" type="button" data-kategori="web" aria-pressed="false">Web</button>
+          <button class="chip" type="button" data-kategori="mobil" aria-pressed="false">Mobil</button>
+          <button class="chip" type="button" data-kategori="donanim" aria-pressed="false">Donanım</button>
+          <button class="chip" type="button" data-kategori="akademik" aria-pressed="false">Akademik</button>
+        </div>
+        <div class="field field--inline">
+          <label for="projectSearch">Projelerde ara</label>
+          <input type="search" id="projectSearch" placeholder="Örn. Three.js, Android" autocomplete="off">
+        </div>
+      </div>
+
+      <p class="status" id="projectStatus" role="status"></p>
+      <div class="project-grid" id="projectList"></div>
+    </section>
+
+    <section class="section" aria-labelledby="depoBaslik">
+      <div class="section__head">
+        <h2 id="depoBaslik">GitHub depolarım</h2>
+        <a class="text-link" href="https://github.com/ErenOnderr" target="_blank" rel="noopener">GitHub profilim</a>
+      </div>
+      <p class="section__note">Bu liste GitHub API'sinden canlı olarak çekilir. Beğendiğin depoyu yıldızla işaretleyebilirsin; seçimin bu tarayıcıda saklanır.</p>
+
+      <div class="toolbar">
+        <div class="field field--inline">
+          <label for="repoSearch">Depolarda ara</label>
+          <input type="search" id="repoSearch" placeholder="Depo adı veya açıklama" autocomplete="off">
+        </div>
+        <div class="field field--inline">
+          <label for="repoLanguage">Dil</label>
+          <select id="repoLanguage">
+            <option value="">Tüm diller</option>
+          </select>
+        </div>
+        <div class="field field--inline">
+          <label for="repoSort">Sırala</label>
+          <select id="repoSort">
+            <option value="guncel">Son güncellenen</option>
+            <option value="yildiz">En çok yıldız</option>
+            <option value="ad">Ada göre (A-Z)</option>
+          </select>
+        </div>
+        <label class="check">
+          <input type="checkbox" id="onlyFavorites">
+          <span>Sadece favorilerim</span>
+        </label>
+      </div>
+
+      <div class="status-box" id="repoStatusBox">
+        <p class="status" id="repoStatus" role="status"></p>
+        <button class="btn btn--small" id="repoRetry" type="button" hidden>Tekrar dene</button>
+      </div>
+      <ul class="repo-list" id="repoList"></ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>© <span id="yil">2026</span> Eren Önder</p>
+      <ul class="site-footer__links">
+        <li><a href="https://github.com/ErenOnderr" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="mailto:erenn364@gmail.com">E-posta</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Sayfanın başına dön">Yukarı</button>
+</body>
+</html>
