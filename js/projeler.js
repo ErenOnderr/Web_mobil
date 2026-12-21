@@ -50,26 +50,142 @@ function projeKartiOlustur(proje) {
 
   govde.append(ust, baslik, ozet, etiketler);
 
+  // Kartın altındaki işlemler: ayrıntı penceresi ve (varsa) dış bağlantı
+  const islemler = document.createElement("div");
+  islemler.className = "project-card__actions";
+
+  const detayButonu = document.createElement("button");
+  detayButonu.type = "button";
+  detayButonu.className = "btn btn--small";
+  detayButonu.dataset.projeId = proje.id;
+  detayButonu.textContent = "Ayrıntılar";
+  detayButonu.setAttribute("aria-label", proje.baslik + " ayrıntılarını aç");
+  islemler.appendChild(detayButonu);
+
   if (proje.baglanti) {
-    const baglanti = document.createElement("a");
-    baglanti.className = "project-card__link";
-    baglanti.href = proje.baglanti.adres;
-    baglanti.target = "_blank";
-    baglanti.rel = "noopener";
-    baglanti.textContent = proje.baglanti.etiket;
-    govde.appendChild(baglanti);
+    islemler.appendChild(baglantiOlustur(proje.baglanti, "project-card__link"));
   }
+
+  govde.appendChild(islemler);
 
   kart.append(gorselKutusu, govde);
   return kart;
 }
 
+function baglantiOlustur(baglantiVerisi, sinif) {
+  const baglanti = document.createElement("a");
+  baglanti.className = sinif;
+  baglanti.href = baglantiVerisi.adres;
+  baglanti.target = "_blank";
+  baglanti.rel = "noopener";
+  baglanti.textContent = baglantiVerisi.etiket;
+  return baglanti;
+}
+
+// Ekrandaki projeler id'ye göre burada tutulur; ayrıntı penceresi veriyi buradan bulur.
+const gosterilenProjeler = new Map();
+
 function kartlariCiz(kapsayici, projeler) {
   kapsayici.replaceChildren();
   projeler.forEach(function (proje) {
+    gosterilenProjeler.set(proje.id, proje);
     kapsayici.appendChild(projeKartiOlustur(proje));
   });
 }
+
+/* ---------- Ayrıntı penceresi (<dialog>) ---------- */
+// Pencere bir kez, createElement ile oluşturulur; her açılışta içi seçilen projeyle doldurulur.
+let detayPenceresi = null;
+
+function detayPenceresiniOlustur() {
+  const pencere = document.createElement("dialog");
+  pencere.className = "project-dialog";
+  pencere.setAttribute("aria-labelledby", "dialogBaslik");
+
+  const kapatButonu = document.createElement("button");
+  kapatButonu.type = "button";
+  kapatButonu.className = "project-dialog__close btn btn--small";
+  kapatButonu.textContent = "Kapat";
+  kapatButonu.addEventListener("click", function () {
+    pencere.close();
+  });
+
+  const icerik = document.createElement("div");
+  icerik.className = "project-dialog__body";
+
+  pencere.append(kapatButonu, icerik);
+
+  // Pencerenin dışındaki karartılmış alana tıklanınca kapanır.
+  pencere.addEventListener("click", function (olay) {
+    if (olay.target === pencere) {
+      pencere.close();
+    }
+  });
+
+  document.body.appendChild(pencere);
+  return pencere;
+}
+
+function detayPenceresiniAc(proje) {
+  if (!detayPenceresi) {
+    detayPenceresi = detayPenceresiniOlustur();
+  }
+  const icerik = detayPenceresi.querySelector(".project-dialog__body");
+  icerik.replaceChildren();
+
+  const ust = document.createElement("p");
+  ust.className = "project-card__meta";
+  ust.textContent = KATEGORI_ADLARI[proje.kategori] + ", " + proje.tarih;
+
+  const baslik = document.createElement("h2");
+  baslik.id = "dialogBaslik";
+  baslik.textContent = proje.baslik;
+
+  const ozet = document.createElement("p");
+  ozet.textContent = proje.ozet;
+
+  const altBaslik = document.createElement("h3");
+  altBaslik.textContent = "Neler yaptım";
+
+  const liste = document.createElement("ul");
+  liste.className = "project-dialog__list";
+  proje.detaylar.forEach(function (madde) {
+    const oge = document.createElement("li");
+    oge.textContent = madde;
+    liste.appendChild(oge);
+  });
+
+  const etiketler = document.createElement("ul");
+  etiketler.className = "tag-list";
+  etiketler.setAttribute("aria-label", "Kullanılan teknolojiler");
+  proje.teknolojiler.forEach(function (teknoloji) {
+    const etiket = document.createElement("li");
+    etiket.textContent = teknoloji;
+    etiketler.appendChild(etiket);
+  });
+
+  icerik.append(ust, baslik, ozet, altBaslik, liste, etiketler);
+
+  if (proje.baglanti) {
+    icerik.appendChild(baglantiOlustur(proje.baglanti, "btn btn--primary"));
+  }
+
+  // showModal: arka plan tıklanamaz olur, Escape tuşu pencereyi kapatır,
+  // kapanınca odak açan butona geri döner.
+  detayPenceresi.showModal();
+}
+
+// Kartlar dinamik oluştuğu için tek bir click dinleyicisi (olay delegasyonu) yeterli.
+document.addEventListener("click", function (olay) {
+  const buton = olay.target.closest("button[data-proje-id]");
+  if (!buton) {
+    return;
+  }
+  const proje = gosterilenProjeler.get(buton.dataset.projeId);
+  if (proje) {
+    detayPenceresiniAc(proje);
+  }
+});
 
 function durumYaz(durumOgesi, metin, tur) {
   durumOgesi.textContent = metin;

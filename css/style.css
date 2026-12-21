@@ -541,10 +541,73 @@ main {
   font-size: 0.975rem;
 }
 
-.project-card__link {
+.project-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--bosluk-2) var(--bosluk-4);
   margin-top: auto;
   padding-top: var(--bosluk-3);
+}
+
+.project-card__link {
   font-weight: 650;
+}
+
+/* Proje ayrıntı penceresi (<dialog>) */
+.project-dialog {
+  width: min(40rem, calc(100% - 2rem));
+  max-height: calc(100% - 2rem);
+  padding: 0;
+  color: var(--renk-metin);
+  background-color: var(--renk-yuzey);
+  border: 0;
+  border-top: 6px solid var(--renk-metin);
+  border-radius: var(--kose);
+}
+
+.project-dialog[open] {
+  animation: belir 200ms ease-out;
+}
+
+.project-dialog::backdrop {
+  background-color: rgb(10 20 16 / 0.6);
+}
+
+.project-dialog__close {
+  float: right;
+  margin: var(--bosluk-3) var(--bosluk-3) 0 0;
+}
+
+.project-dialog__body {
+  padding: var(--bosluk-4);
+}
+
+.project-dialog__body h2 {
+  font-size: clamp(1.375rem, 1.1rem + 1.2vw, 1.75rem);
+}
+
+.project-dialog__body h3 {
+  margin-top: var(--bosluk-4);
+  margin-bottom: var(--bosluk-2);
+}
+
+.project-dialog__list {
+  margin-bottom: var(--bosluk-4);
+  padding-left: 1.25rem;
+  list-style: square;
+}
+
+.project-dialog__list li {
+  margin-bottom: var(--bosluk-1);
+}
+
+.project-dialog__list li::marker {
+  color: var(--renk-cay);
+}
+
+.project-dialog__body .tag-list {
+  margin-bottom: var(--bosluk-4);
 }
 
 .tag-list {
