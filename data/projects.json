@@ -5,10 +5,25 @@
     "kategori": "web",
     "tarih": "Ağustos – Eylül 2026",
     "ozet": "Bir sürücü kursu için tarayıcıda çalışan 3D park simülatörü, MEB e-sınav modülü ve kaydırma animasyonları içeren web platformu. Hostinger üzerinde yayında, bakımını ben yapıyorum.",
-    "teknolojiler": ["Three.js", "WebGL", "GSAP", "Vanilla JS", "Hostinger"],
+    "detaylar": [
+      "Three.js ile tarayıcıda çalışan 3D park simülatörü",
+      "MEB e-sınav formatında deneme sınavı modülü",
+      "GSAP ile kaydırmaya bağlı sayfa animasyonları",
+      "Hostinger üzerinde yayına alma ve bakım"
+    ],
+    "teknolojiler": [
+      "Three.js",
+      "WebGL",
+      "GSAP",
+      "Vanilla JS",
+      "Hostinger"
+    ],
     "gorsel": "img/proje-surucu-kursu.svg",
     "gorselAlt": "Üstten görünüşte park alanı ve park yerine giren bir araç çizimi",
-    "baglanti": { "etiket": "Siteyi aç", "adres": "https://osmanlısürücükursu.com" },
+    "baglanti": {
+      "etiket": "Siteyi aç",
+      "adres": "https://osmanlısürücükursu.com"
+    },
     "oneCikan": true
   },
   {
@@ -17,10 +32,20 @@
     "kategori": "mobil",
     "tarih": "Aralık 2025",
     "ozet": "Ehliyet sınavına hazırlanan adaylar için geliştirdiğim Android uygulaması. Google Play Store'da yayında.",
-    "teknolojiler": ["Android", "Google Play"],
+    "detaylar": [
+      "Ehliyet sınavına hazırlanan adaylar için Android uygulaması",
+      "Google Play Store yayın sürecinin tamamı"
+    ],
+    "teknolojiler": [
+      "Android",
+      "Google Play"
+    ],
     "gorsel": "img/proje-trafik-kocu.svg",
     "gorselAlt": "Ekranında çoktan seçmeli sınav sorusu görünen bir telefon çizimi",
-    "baglanti": { "etiket": "Google Play'de gör", "adres": "https://play.google.com/store/apps/details?id=com.trafikkocu.app" },
+    "baglanti": {
+      "etiket": "Google Play'de gör",
+      "adres": "https://play.google.com/store/apps/details?id=com.trafikkocu.app"
+    },
     "oneCikan": true
   },
   {
@@ -29,7 +54,17 @@
     "kategori": "web",
     "tarih": "Aralık 2025 – 2026",
     "ozet": "Kurduğum ve 2026 boyunca yürüttüğüm yazılım ve web geliştirme şirketi. Müşteriler için web uygulamaları, arayüz prototipleri, medya ve performans optimizasyonu, canlı sunucu dağıtımı ve bakımı yaptım.",
-    "teknolojiler": ["Vanilla JS", "Vite", "UI/UX", "Hostinger"],
+    "detaylar": [
+      "Müşteri projeleri için arayüz (UI/UX) prototipleme",
+      "FFmpeg ve ImageMagick ile görsel ve video optimizasyonu (WebP/WebM)",
+      "Hostinger üzerinde canlı sunucu dağıtımı ve bakımı"
+    ],
+    "teknolojiler": [
+      "Vanilla JS",
+      "Vite",
+      "UI/UX",
+      "Hostinger"
+    ],
     "gorsel": "img/proje-novanesttech.svg",
     "gorselAlt": "İçinde sayfa düzeni taslağı olan bir tarayıcı penceresi çizimi",
     "baglanti": null,
@@ -41,7 +76,17 @@
     "kategori": "akademik",
     "tarih": "Güz 2026",
     "ozet": "CEN207 Veri Yapıları dönem projesi. Hash tablosu ve çift yönlü bağlı listeyle O(1) erişimli en son kullanılan önbelleği. İki kişilik ekip; önce C, ardından Java sürümü.",
-    "teknolojiler": ["C", "Java", "Veri yapıları"],
+    "detaylar": [
+      "Hash tablosu ile O(1) anahtar arama",
+      "Çift yönlü bağlı liste ile kullanım sırası takibi",
+      "Önce C, ardından Java sürümü",
+      "İki kişilik ekip, GitHub üzerinden ortak çalışma"
+    ],
+    "teknolojiler": [
+      "C",
+      "Java",
+      "Veri yapıları"
+    ],
     "gorsel": "img/proje-lru-cache.svg",
     "gorselAlt": "Oklarla birbirine bağlı dört kutudan oluşan bağlı liste çizimi",
     "baglanti": null,
@@ -53,7 +98,18 @@
     "kategori": "donanim",
     "tarih": "2026",
     "ozet": "Ryzen 5 5600 ve RTX 3080 ile masaüstü sistem kurulumu. Ekran kartında termal macun yenileme, kasa içi hava akışı düzenlemesi ve BIOS üzerinden DDR4 belleği 2133 MHz'ten 2666 MHz'e kararlı şekilde çıkarma.",
-    "teknolojiler": ["Donanım montajı", "Termal bakım", "BIOS", "Hız aşırtma"],
+    "detaylar": [
+      "Ryzen 5 5600, RTX 3080 ve ASRock A520M ile sistem kurulumu",
+      "RTX 3080 sökülüp termal macunu yenilendi (Arctic MX-6)",
+      "Kasa içi hava akışı düzenlemesi",
+      "BIOS'ta DDR4 belleği 2133 MHz'ten 2666 MHz'e kararlı hız aşırtma"
+    ],
+    "teknolojiler": [
+      "Donanım montajı",
+      "Termal bakım",
+      "BIOS",
+      "Hız aşırtma"
+    ],
     "gorsel": "img/proje-am4-sistem.svg",
     "gorselAlt": "İşlemci soketi, bellek yuvaları ve ekran kartı görünen bir anakart çizimi",
     "baglanti": null,
@@ -65,10 +121,24 @@
     "kategori": "akademik",
     "tarih": "Aralık 2026",
     "ozet": "CEN303 Web Mobil Programlama final projesi. Hiçbir kütüphane kullanmadan HTML, CSS ve JavaScript ile yazıldı; proje verisi JSON'dan, depolar GitHub API'sinden geliyor.",
-    "teknolojiler": ["HTML", "CSS", "JavaScript", "Fetch API"],
+    "detaylar": [
+      "Kütüphane kullanmadan HTML, CSS ve JavaScript",
+      "fetch ile JSON verisi ve GitHub API",
+      "localStorage ile tema, favoriler ve form taslağı",
+      "Telefon, tablet ve masaüstüne uyumlu tasarım, karanlık tema"
+    ],
+    "teknolojiler": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Fetch API"
+    ],
     "gorsel": "img/proje-portfolyo.svg",
     "gorselAlt": "Açılı ve köşeli parantezlerden oluşan kod simgesi çizimi",
-    "baglanti": { "etiket": "Kaynak kodu", "adres": "https://github.com/ErenOnderr/Web_mobil" },
+    "baglanti": {
+      "etiket": "Kaynak kodu",
+      "adres": "https://github.com/ErenOnderr/Web_mobil"
+    },
     "oneCikan": false
   }
 ]
