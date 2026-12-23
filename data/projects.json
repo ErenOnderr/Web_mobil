@@ -75,7 +75,7 @@
     "baslik": "LRU Cache Simulator",
     "kategori": "akademik",
     "tarih": "Güz 2026",
-    "ozet": "CEN207 Veri Yapıları dönem projesi. Hash tablosu ve çift yönlü bağlı listeyle O(1) erişimli en son kullanılan önbelleği. İki kişilik ekip; önce C, ardından Java sürümü.",
+    "ozet": "CEN207 Veri Yapıları dönem projesi. Hash tablosu ve çift yönlü bağlı listeyle O(1) erişimli LRU önbellek; yer dolunca en uzun süredir kullanılmayan kayıt çıkarılır. İki kişilik ekip; önce C, ardından Java sürümü.",
     "detaylar": [
       "Hash tablosu ile O(1) anahtar arama",
       "Çift yönlü bağlı liste ile kullanım sırası takibi",
